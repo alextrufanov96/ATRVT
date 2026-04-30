@@ -1,0 +1,17 @@
+<Project>
+  <PropertyGroup>
+    <!-- Enable nullable reference types -->
+    <Nullable>enable</Nullable>
+    
+    <!-- Language version -->
+    <LangVersion>latest</LangVersion>
+    
+    <!-- Nullable context options -->
+    <NullableContextOptions>enable</NullableContextOptions>
+  </PropertyGroup>
+  
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net48'">
+    <!-- Define constants for Revit API -->
+    <DefineConstants>$(DefineConstants);REVIT_2024</DefineConstants>
+  </PropertyGroup>
+</Project>
