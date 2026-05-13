@@ -1,43 +1,25 @@
-# Build results
-bin/
-obj/
+```
+# Build artifacts
+*.obj
+*.exe
 *.dll
 *.pdb
-*.mdb
+*.userprefs
+*.cache
+*.tmp
 
-# Revit specific
-# *.addin - we want to keep Manifest.addin in the project
-# but ignore if it's in the root or addins folder
-Addins/
-*.log
-
-# IDE and Editor folders
-.vscode/
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/settings.json
-.vs/
-*.suo
-*.user
-*.sln.docstates
-
-# .NET SDK and runtime (if you keep SDK in project folder)
-MyDotnetSDK/
-.dotnet/
-
-# NuGet
-.nuget/
-packages.lock.json
+# Dependencies
+packages/
+bin/
+obj/
 
 # Logs
 *.log
 
-# macOS
-.DS_Store
+# Visual Studio Code
+.vscode/
 
-# Windows thumbnails
-Thumbs.db
-
-# User-specific files
-*.userprefs
-
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+```

@@ -34,10 +34,18 @@ namespace ReinforcementPlugin
                     Assembly.GetExecutingAssembly().Location,
                     "ReinforcementPlugin.Commands.ScheduleRebarCommand");
 
+                // Create push button data for FindRebarDuplicatesCommand
+                PushButtonData findDuplicatesData = new PushButtonData(
+                    "FindRebarDuplicates",
+                    "Дубли\nарматуры",
+                    Assembly.GetExecutingAssembly().Location,
+                    "ReinforcementPlugin.Commands.FindRebarDuplicatesCommand");
+
                 // Add buttons to panel
                 panel.AddItem(placeRebarData);
                 panel.AddItem(tagRebarData);
                 panel.AddItem(scheduleRebarData);
+                panel.AddItem(findDuplicatesData);
 
                 return Result.Succeeded;
             }
